@@ -23,7 +23,3 @@ flowchart LR
 ```
 
 The backend is maintained separately and is not assumed to be publicly available. The frontend is a hackathon prototype, not a production service: route guards are currently disabled on some routes, and the experimental assistant must not be given an API secret in a browser environment. Implement server-side authorization and a server-side model proxy before any public deployment.
-
-## Attribution
-
-This repository is a fork of [Kanivan-S/Scribe-management-ui](https://github.com/Kanivan-S/Scribe-management-ui), with additional UI integration and scheduling work. Retain original project attribution and review the applicable permissions before publishing any related backend.
